@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #667eea;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.location-info {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+#location {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+#refreshLocation {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#refreshLocation:hover {
+    background: #5568d3;
+}
+
+.time-display {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.current-time, .iftar-time {
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.current-time {
+    background: #e3f2fd;
+}
+
+.iftar-time {
+    background: #fff3e0;
+}
+
+.current-time h2, .iftar-time h2 {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+#currentTime, #iftarTime {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #333;
+}
+
+.countdown {
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.countdown h3 {
+    margin-bottom: 10px;
+}
+
+#countdown {
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+.prayer-times {
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+.prayer-times h3 {
+    text-align: center;
+    color: #667eea;
+    margin-bottom: 15px;
+}
+
+.prayer-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin-bottom: 8px;
+    background: white;
+    border-radius: 5px;
+}
+
+.prayer-name {
+    font-weight: 600;
+    color: #555;
+}
+
+.prayer-time {
+    color: #667eea;
+    font-weight: bold;
+}
+
+@media (max-width: 480px) {
+    .time-display {
+        grid-template-columns: 1fr;
+    }
+    
+    #countdown {
+        font-size: 2em;
+    }
+}

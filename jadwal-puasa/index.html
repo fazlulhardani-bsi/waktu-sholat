@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Buka Puasa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌙 Jadwal Buka Puasa</h1>
+        
+        <div class="location-info">
+            <p id="location">Mendeteksi lokasi...</p>
+            <button id="refreshLocation">🔄 Perbarui Lokasi</button>
+        </div>
+
+        <div class="time-display">
+            <div class="current-time">
+                <h2>Waktu Sekarang</h2>
+                <p id="currentTime">--:--:--</p>
+            </div>
+            
+            <div class="iftar-time">
+                <h2>Waktu Berbuka</h2>
+                <p id="iftarTime">--:--</p>
+            </div>
+        </div>
+
+        <div class="countdown">
+            <h3>Hitung Mundur</h3>
+            <p id="countdown">--:--:--</p>
+        </div>
+
+        <div class="prayer-times">
+            <h3>Jadwal Sholat Hari Ini</h3>
+            <div id="prayerList">Memuat jadwal...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
